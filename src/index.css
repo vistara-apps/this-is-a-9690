@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    background: hsl(210 30% 10%);
+    color: hsl(0 0% 95%);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .gradient-border {
+    position: relative;
+    background: linear-gradient(45deg, hsl(210 70% 55%), hsl(30 90% 60%));
+    padding: 1px;
+    border-radius: 12px;
+  }
+  
+  .gradient-border > * {
+    background: hsl(210 30% 15%);
+    border-radius: 11px;
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 5px hsl(210 70% 55%), 0 0 10px hsl(210 70% 55%), 0 0 20px hsl(210 70% 55%);
+  }
+}
